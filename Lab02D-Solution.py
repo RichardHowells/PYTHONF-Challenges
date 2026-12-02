@@ -42,7 +42,7 @@ dict_3 = dict(dict_1)  # Copy the dictionary, why is dict_3 = dict2 not going to
 dict_3.update(dict_2)
 print(dict_3)
 
-# Add a key4 to dict_1, then we will see what happens with the update
+# Reset dict_1 this time with a key4 to dict_1, then we will see what happens with the update
 
 dict_1 = {'key1': 1, 'key2': 2, 'key3': 3, 'key4': -1}
 
