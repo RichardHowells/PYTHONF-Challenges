@@ -19,7 +19,7 @@ values = [1, 2, 3]
 
 # zip will take the first item in the keys sequence and 
 # pair it with the first value in the values sequence
-# Then the second tiem in each sequence...
+# Then the second item in each sequence...
 pairs = zip(keys, values)
 
 # The dict constructor will take each incoming pair (k, v)
