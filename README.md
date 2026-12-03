@@ -414,6 +414,8 @@ Run the command...
 
 `python -m pydoc <name of the file with your powers function>`
 
+**NOTE** You **will** need a directory as part of the file name.  `.\` for the current directory will do.  Something like `.\functions.py`. Otherwise the pydoc module thinks you are looking for a function name inside the module.
+
 See that the pydoc system extracts the content of your doc string.  Doc strings are a general idea and can be used for files, functions, classes, etc in a python application.
 
 Add a couple more functions, with doc strings, to the file and try generating the pydoc output again
